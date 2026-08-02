@@ -1,1 +1,1 @@
-# Starity--AI-Coach-website
+# Starity-AI-Coach-website

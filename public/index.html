@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Starity | AI Career Coach | Personalized Career Guidance & Planning</title>
+  <meta name="description" content="Starity is your AI career coach that builds your Career DNA, creates personalized career plans, and keeps you accountable weekly. Start a free 15-min coaching session. Voice or chat.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://starity.co/">
+  <meta name="theme-color" content="#1A050D">
+  <meta name="author" content="Starity Technologies Pvt. Ltd.">
+  <meta name="keywords" content="ai career coach, career coaching, career guidance, career planning, career DNA, job search help, interview preparation, resume builder, salary negotiation, career change, career development, personalized career plan, ai coaching platform, career growth, career transition">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Starity">
+  <meta property="og:title" content="Starity | AI Career Coach That Remembers You">
+  <meta property="og:description" content="Build your Career DNA, get a personalized career plan, and stay accountable with weekly AI coaching. Free 15-min session. Voice or chat.">
+  <meta property="og:url" content="https://starity.co/">
+  <meta property="og:image" content="https://starity.co/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Starity | AI Career Coach That Remembers You">
+  <meta name="twitter:description" content="Build your Career DNA, get a personalized career plan, and stay accountable with weekly AI coaching.">
+  <meta name="twitter:image" content="https://starity.co/og-image.jpg">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Starity",
+    "url": "https://starity.co",
+    "description": "AI-powered career coaching platform that builds your Career DNA, creates personalized career plans, and provides weekly accountability coaching via voice or chat.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free 15-minute career coaching session"
+    },
+    "creator": {
+      "@type": "Organization",
+      "name": "Starity Technologies Pvt. Ltd.",
+      "url": "https://starity.co"
+    },
+    "featureList": [
+      "AI Career Coaching",
+      "Career DNA Analysis",
+      "Personalized Career Planning",
+      "Resume Building",
+      "Interview Preparation",
+      "Salary Intelligence",
+      "Job Matching",
+      "Weekly Accountability Check-ins",
+      "WhatsApp Coaching Integration"
+    ]
+  }
+  </script>
+
+  <!-- FAQ Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is Starity?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Starity is an AI career coach that builds your Career DNA, a comprehensive profile of your skills, strengths, values, and goals, then creates a personalized career plan and keeps you accountable with weekly coaching sessions via voice, chat, or WhatsApp."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is Career DNA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Career DNA is Starity's proprietary career intelligence framework that maps 17 dimensions of your professional identity, from hard skills and experience to personality traits, work style, and career goals, giving your AI coach the full picture of who you are, not just what your resume says."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Starity free to use?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, Starity offers a free 15-minute career coaching session to get started. Upload your resume, share your ambitions, and get your personalized Career DNA and career plan. No credit card required."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is Starity different from ChatGPT for career advice?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Unlike generic AI chatbots, Starity remembers your career history, tracks your progress weekly, follows up via WhatsApp, and builds a living Career DNA that evolves as you grow. It's coaching, not just conversation."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/pages/home.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════ S0: NAV ═══════════════════════════ -->
+  <nav id="s0-nav" aria-label="Primary navigation">
+    <a href="/" class="nav-logo" aria-label="Starity AI Career Coach"><img src="assets/images/starity-logo-with-tagline.png" alt="Starity" style="height:36px;width:auto;display:block;"></a>
+    <a href="#" class="nav-cta" aria-label="Start free AI career coaching session">Start Free Session</a>
+  </nav>
+
+  <!-- ═══════════════════════════ S1: HERO ══════════════════════════ -->
+  <section id="s1-hero" aria-label="Hero">
+    <div id="s1-sticky">
+
+      <!-- Video — full-bleed, scrubbed by scroll -->
+      <video
+        id="hero-video"
+        muted
+        playsinline
+        preload="auto"
+        aria-hidden="true"
+      ></video>
+
+      <!-- Layer A: Initial black overlay (30% → fades out) -->
+      <div id="hero-init-overlay" aria-hidden="true"></div>
+
+      <!-- Layer B: Initial copy (fades out as user scrolls) -->
+      <div id="hero-init-copy">
+        <h1 id="hero-headline">Every career tells a story.</h1>
+        <p  id="hero-subhead">Keep scrolling to discover yours.</p>
+        <div id="scroll-indicator" aria-hidden="true">
+          <span class="scroll-arrow">↓</span>
+          <span class="scroll-label">Scroll to continue</span>
+        </div>
+      </div>
+
+      <!-- Layer C: Story dark overlay (#1A050D, fades in) -->
+      <div id="hero-story-overlay" aria-hidden="true"></div>
+
+      <!-- Layer D: Story copy — stagger reveals -->
+      <div id="hero-story-copy">
+        <span class="story-line" id="story-line-1">You've Been Applying for Jobs.</span>
+        <span class="story-line" id="story-line-2">But…</span>
+        <span class="story-line" id="story-line-3">Has Anyone Ever Understood <em>YOU?</em></span>
+        <p id="story-sub">
+          The AI career coach that starts with who you are,<br>not what you've done.
+        </p>
+        <div id="story-cta">
+          <a href="#" class="btn-primary" aria-label="Start your free AI career coaching session">Start Free Session</a>
+          <span class="cta-meta">15 min · Voice or Chat · No credit card</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════ S2: STUCK — CARD FAN ════════════════════ -->
+  <section id="s2-stuck" aria-label="The Struggle Is Real">
+    <div id="s2-sticky">
+
+      <!-- Heading -->
+      <div id="s2-head">
+        <span id="s2-eyebrow">The Struggle Is Real</span>
+        <h2 id="s2-title">Feeling <em>stuck?</em></h2>
+      </div>
+
+      <!-- Card fan — 5 problem cards -->
+      <div id="s2-fan-wrap">
+
+        <div class="s2-card" data-i="0">
+          <span class="s2-card-num">01</span>
+          <div class="s2-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 11l12 4 12-8 12 4v26l-12-4-12 8-12-4V11z"/>
+              <circle cx="24" cy="24" r="3" fill="currentColor" stroke="none"/>
+              <line x1="24" y1="27" x2="24" y2="31"/>
+            </svg>
+          </div>
+          <p class="s2-card-text">Not sure what's<br>next for you?</p>
+        </div>
+
+        <div class="s2-card" data-i="1">
+          <span class="s2-card-num">02</span>
+          <div class="s2-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <circle cx="24" cy="26" r="16"/>
+              <circle cx="24" cy="26" r="9"/>
+              <circle cx="24" cy="26" r="3" fill="currentColor" stroke="none"/>
+              <line x1="36" y1="10" x2="30" y2="16"/>
+              <polyline points="36,6 42,6 42,12" opacity=".45"/>
+            </svg>
+          </div>
+          <p class="s2-card-text">Applying hard,<br>hearing nothing?</p>
+        </div>
+
+        <div class="s2-card" data-i="2">
+          <span class="s2-card-num">03</span>
+          <div class="s2-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M24 38V14c-4-4-14-4-16-2v24c2-2 12-2 16 2z"/>
+              <path d="M24 14c4-4 14-4 16-2v24c-2-2-12-2-16 2z"/>
+              <line x1="12" y1="21" x2="20" y2="21" opacity=".45"/>
+              <line x1="12" y1="27" x2="18" y2="27" opacity=".45"/>
+            </svg>
+          </div>
+          <p class="s2-card-text">Unsure what<br>to learn next?</p>
+        </div>
+
+        <div class="s2-card" data-i="3">
+          <span class="s2-card-num">04</span>
+          <div class="s2-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="24" y1="7" x2="24" y2="41"/>
+              <path d="M32 15h-9a5 5 0 0 0 0 10h6a5 5 0 0 1 0 10H16"/>
+              <polyline points="20,38 14,44 8,38" opacity=".4"/>
+            </svg>
+          </div>
+          <p class="s2-card-text">Feeling underpaid<br>but afraid to ask?</p>
+        </div>
+
+        <div class="s2-card" data-i="4">
+          <span class="s2-card-num">05</span>
+          <div class="s2-card-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="24,5 28.5,17.5 42,17.5 31.5,26 35,39 24,31.5 13,39 16.5,26 6,17.5 19.5,17.5"/>
+              <line x1="24" y1="22" x2="24" y2="29" stroke-dasharray="2 3" opacity=".45"/>
+            </svg>
+          </div>
+          <p class="s2-card-text">Starting to lose<br>your confidence?</p>
+        </div>
+
+      </div><!-- /#s2-fan-wrap -->
+
+      <!-- Resolution — revealed after cards scatter -->
+      <div id="s2-resolution">
+        <p id="s2-res-main">You're not <em>alone.</em></p>
+        <p id="s2-res-sub">Thousands of professionals feel exactly this way.<br>
+        The problem isn't your effort. It's that no one has ever<br>
+        built a career coaching system around <em>you</em>.</p>
+      </div>
+
+    </div><!-- /#s2-sticky -->
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════════
+       S3 — CAREER DNA REVEAL
+       ═════════════════════════════════════════════════════════════════ -->
+  <section id="s3-dna" aria-label="Career DNA Reveal">
+    <div id="s3-sticky">
+
+      <!-- Scene 1: Counter → 10% Headline -->
+      <div id="s3-scene1">
+        <p id="s3-headline">
+          <span id="s3-hl-pre">Your resume is only</span>
+          <span id="s3-pct">0%</span>
+          <span id="s3-hl-post">of your story.</span>
+        </p>
+      </div>
+
+      <!-- Scene 2: Full resume card -->
+      <div id="s3-resume-wrap">
+        <div id="s3-resume-card">
+
+          <!-- Header -->
+          <div class="s3-r-head">
+            <div class="s3-r-avatar">AC</div>
+            <div>
+              <div class="s3-r-name">Alex Carter</div>
+              <div class="s3-r-role">Senior Product Manager</div>
+              <div class="s3-r-contact">alex.carter@gmail.com · San Francisco, CA</div>
+            </div>
+          </div>
+
+          <!-- Experience -->
+          <div class="s3-r-section">
+            <div class="s3-r-lbl">Experience</div>
+            <div class="s3-r-entry">
+              <div class="s3-r-entry-row">
+                <span class="s3-r-co">TechCorp Inc.</span>
+                <span class="s3-r-date">2021–Present</span>
+              </div>
+              <div class="s3-r-jobtitle">Senior Product Manager</div>
+              <div class="s3-r-bullet">Led 3 cross-functional launches · +40% ARR</div>
+              <div class="s3-r-bullet">Managed roadmap for 200k+ active users</div>
+            </div>
+            <div class="s3-r-entry">
+              <div class="s3-r-entry-row">
+                <span class="s3-r-co">StartupXYZ</span>
+                <span class="s3-r-date">2018–2021</span>
+              </div>
+              <div class="s3-r-jobtitle">Product Manager</div>
+              <div class="s3-r-bullet">0→1 B2B SaaS with 200+ enterprise clients</div>
+            </div>
+          </div>
+
+          <!-- Skills -->
+          <div class="s3-r-section">
+            <div class="s3-r-lbl">Skills</div>
+            <div class="s3-r-tags">
+              <span>Strategy</span><span>Analytics</span><span>Growth</span>
+              <span>Leadership</span><span>Agile</span><span>SQL</span>
+            </div>
+          </div>
+
+          <!-- Education -->
+          <div class="s3-r-section">
+            <div class="s3-r-lbl">Education</div>
+            <div class="s3-r-entry">
+              <div class="s3-r-entry-row">
+                <span class="s3-r-co">Stanford GSB</span>
+                <span class="s3-r-date">2018</span>
+              </div>
+              <div class="s3-r-jobtitle">MBA · Business Strategy</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Scene 3: 17 chips -->
+      <div id="s3-chips-wrap">
+        <div class="s3-chip s3-chip-resume" data-ci="0">Experience</div>
+        <div class="s3-chip s3-chip-resume" data-ci="1">Skills</div>
+        <div class="s3-chip s3-chip-resume" data-ci="2">Projects</div>
+        <div class="s3-chip s3-chip-resume" data-ci="3">Education</div>
+        <div class="s3-chip s3-chip-resume" data-ci="4">Achievements</div>
+        <div class="s3-chip s3-chip-insight" data-ci="5">Career Goals</div>
+        <div class="s3-chip s3-chip-insight" data-ci="6">Strengths</div>
+        <div class="s3-chip s3-chip-insight" data-ci="7">Work Style</div>
+        <div class="s3-chip s3-chip-insight" data-ci="8">Values</div>
+        <div class="s3-chip s3-chip-insight" data-ci="9">Personality</div>
+        <div class="s3-chip s3-chip-insight" data-ci="10">Motivation</div>
+        <div class="s3-chip s3-chip-insight" data-ci="11">Leadership</div>
+        <div class="s3-chip s3-chip-insight" data-ci="12">Market Fit</div>
+        <div class="s3-chip s3-chip-insight" data-ci="13">Salary Potential</div>
+        <div class="s3-chip s3-chip-insight" data-ci="14">Confidence</div>
+        <div class="s3-chip s3-chip-insight" data-ci="15">Communication</div>
+        <div class="s3-chip s3-chip-insight" data-ci="16">Decision Making</div>
+      </div>
+
+      <!-- Scene 4: DNA Canvas -->
+      <canvas id="s3-canvas"></canvas>
+
+      <!-- Scene 5: Final copy -->
+      <div id="s3-final-copy">
+        <p id="s3-final-hl">This is your<br><em>Career DNA.</em></p>
+        <p id="s3-final-sub">The full picture of who you are: skills, strengths, values, and potential.<br>Not just what your resume says.</p>
+      </div>
+
+    </div><!-- /#s3-sticky -->
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════════════
+       S4 — HOW IT WORKS
+       ═════════════════════════════════════════════════════════════════ -->
+  <section id="s4-how" aria-label="How It Works">
+    <div class="s4-wrap">
+
+      <!-- Header -->
+      <div class="s4-header">
+        <p class="s4-header-eyebrow">HOW IT WORKS</p>
+        <h2 class="s4-header-h2">From conversation to <em>career clarity.</em></h2>
+        <p class="s4-header-sub">Your AI career coach in 5 simple steps.</p>
+      </div>
+
+      <!-- 2-col body -->
+      <div class="s4-body">
+
+        <!-- LEFT: Steps card -->
+        <div class="s4-steps-card">
+          <div class="s4-new-step s4-ns-active" data-step="0">
+            <div class="s4-ns-num">01</div>
+            <div class="s4-ns-ico">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><rect x="2" y="1" width="10" height="13" rx="1.5"/><path d="M9 1v4h3"/><path d="M4 7.5h6M4 10h4"/><circle cx="12.5" cy="12.5" r="2.5"/><path d="M12.5 11.2v1.3M11.5 12.5h2" stroke-width="1.2"/></svg>
+            </div>
+            <div class="s4-ns-body">
+              <div class="s4-ns-title">Upload your resume <span class="s4-ns-arr">›</span></div>
+              <div class="s4-ns-desc">Drop your CV or connect Google Drive. Starity reads between the lines — extracting what's implied, not just stated.</div>
+            </div>
+          </div>
+          <div class="s4-new-step" data-step="1">
+            <div class="s4-ns-num">02</div>
+            <div class="s4-ns-ico">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="6"/><circle cx="8" cy="8" r="2.5"/><path d="M8 2v1.5M8 12.5V14M2 8h1.5M12.5 8H14"/></svg>
+            </div>
+            <div class="s4-ns-body">
+              <div class="s4-ns-title">Share your ambitions <span class="s4-ns-arr">›</span></div>
+              <div class="s4-ns-desc">Tell us your goals, dreams and what you truly want.</div>
+            </div>
+          </div>
+          <div class="s4-new-step" data-step="2">
+            <div class="s4-ns-num">03</div>
+            <div class="s4-ns-ico">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M8 2c0 1.5-1.5 2-1.5 3.5S8 7.5 8 9s-1.5 2-1.5 3.5S8 14 8 14M8 2c0 1.5 1.5 2 1.5 3.5S8 7.5 8 9s1.5 2 1.5 3.5S8 14 8 14"/><path d="M3.5 5.5c1.1.4 2 1.5 2 3s-.9 2.6-2 3M12.5 5.5c-1.1.4-2 1.5-2 3s.9 2.6 2 3"/></svg>
+            </div>
+            <div class="s4-ns-body">
+              <div class="s4-ns-title">Build your Career DNA <span class="s4-ns-arr">›</span></div>
+              <div class="s4-ns-desc">AI-powered career analysis maps your skills, strengths, gaps and growth potential.</div>
+            </div>
+          </div>
+          <div class="s4-new-step" data-step="3">
+            <div class="s4-ns-num">04</div>
+            <div class="s4-ns-ico">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><rect x="1.5" y="4" width="13" height="9" rx="1"/><path d="M5 4V3a3 3 0 016 0v1"/><path d="M5 8h6M5 11h4"/></svg>
+            </div>
+            <div class="s4-ns-body">
+              <div class="s4-ns-title">Get your personalised plan <span class="s4-ns-arr">›</span></div>
+              <div class="s4-ns-desc">Receive a step-by-step roadmap tailored to your goals.</div>
+            </div>
+          </div>
+          <div class="s4-new-step" data-step="4">
+            <div class="s4-ns-num">05</div>
+            <div class="s4-ns-ico">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="2,12 5,9 8,10.5 14,4"/><polyline points="10,4 14,4 14,8"/></svg>
+            </div>
+            <div class="s4-ns-body">
+              <div class="s4-ns-title">Stay accountable, weekly <span class="s4-ns-arr">›</span></div>
+              <div class="s4-ns-desc">Weekly coaching check-ins via chat or WhatsApp keep you on track and growing.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Browser mockup (original screens) -->
+    <div id="s4-right">
+      <div id="s4-browser">
+        <!-- Browser chrome -->
+        <div id="s4-bbar">
+          <div class="s4-bdot s4-bdot-r"></div>
+          <div class="s4-bdot s4-bdot-y"></div>
+          <div class="s4-bdot s4-bdot-g"></div>
+          <div id="s4-burl">
+            <svg width="9" height="10" viewBox="0 0 9 10" fill="none"><rect x="1" y="4" width="7" height="5.5" rx="1" stroke="currentColor" stroke-width="1"/><path d="M3 4V3a1.5 1.5 0 013 0v1" stroke="currentColor" stroke-width="1"/></svg>
+            <span id="s4-burl-txt">starity.app/upload</span>
+          </div>
+        </div>
+        <!-- Screens container -->
+        <div id="s4-bbody">
+
+          <!-- ── SCREEN 0: UPLOAD ── -->
+          <div class="s4-screen s4-sc-active" id="s4-sc0">
+            <div class="s4-schdr">
+              <div>
+                <div class="s4-sctit">Upload Your Resume</div>
+                <div class="s4-scsub">Drop your PDF or paste a link. We extract your full career history in seconds.</div>
+              </div>
+            </div>
+            <div class="s4-sscroll">
+              <div class="s4-up-outer">
+                <div class="s4-up-zone">
+                  <!-- floating file icons -->
+                  <div class="s4-file s4-file-pdf">
+                    <svg width="12" height="14" viewBox="0 0 12 14" fill="none"><rect width="12" height="14" rx="2" fill="#FFEBEE"/><path d="M7 0v4h4" stroke="#E53935" stroke-width="0.8"/><rect x="1" y="7" width="6" height="1" rx="0.5" fill="#E53935" opacity=".5"/><rect x="1" y="9" width="4" height="1" rx="0.5" fill="#E53935" opacity=".5"/></svg>
+                    PDF
+                  </div>
+                  <div class="s4-file s4-file-docx">
+                    <svg width="12" height="14" viewBox="0 0 12 14" fill="none"><rect width="12" height="14" rx="2" fill="#E3F2FD"/><path d="M7 0v4h4" stroke="#1565C0" stroke-width="0.8"/><rect x="1" y="7" width="6" height="1" rx="0.5" fill="#1565C0" opacity=".5"/></svg>
+                    DOCX
+                  </div>
+                  <div class="s4-file s4-file-txt">
+                    <svg width="12" height="14" viewBox="0 0 12 14" fill="none"><rect width="12" height="14" rx="2" fill="#F5F5F5"/><path d="M7 0v4h4" stroke="#666" stroke-width="0.8"/><rect x="1" y="7" width="6" height="1" rx="0.5" fill="#666" opacity=".4"/></svg>
+                    TXT
+                  </div>
+                  <div class="s4-up-circ">
+                    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#C6093F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 15V7M7.5 10.5l3.5-3.5 3.5 3.5"/><circle cx="11" cy="11" r="9" stroke-width="1.5" opacity=".25"/></svg>
+                  </div>
+                  <div class="s4-up-h">Drop <span>your resume</span> here</div>
+                  <p class="s4-up-sub">PDF, DOCX or paste a link &nbsp;·&nbsp; Max 5MB</p>
+                  <div class="s4-up-divider"><span>OR CONNECT DIRECTLY</span></div>
+                  <div class="s4-up-btns">
+                    <div class="s4-up-btn">
+                      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect width="16" height="16" rx="8" fill="#0A66C2"/><rect x="5.5" y="6.5" width="1.4" height="4" rx=".4" fill="#fff"/><rect x="5.5" y="4.5" width="1.4" height="1.4" rx=".7" fill="#fff"/><path d="M8.5 8.8c0-.7.4-1.1.95-1.1s.95.4.95 1.1V10.5H11.8V8.8c0-1.35-.7-2-1.7-2-.55 0-.95.25-1.15.55V6.9H7.3v3.6h1.2V8.8z" fill="#fff"/></svg>
+                      LinkedIn
+                    </div>
+                    <div class="s4-up-btn">
+                      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M14.5 8.15c0-.52-.05-1.02-.14-1.5H8v2.84h3.58a3.07 3.07 0 01-1.33 2.01v1.67h2.15c1.26-1.16 1.99-2.87 1.99-5.02z" fill="#4285F4"/><path d="M8 14.5c1.8 0 3.33-.6 4.44-1.63l-2.15-1.67c-.6.4-1.37.64-2.29.64-1.76 0-3.25-1.19-3.78-2.78H2v1.73A6.5 6.5 0 008 14.5z" fill="#34A853"/><path d="M4.22 9.06A3.87 3.87 0 014 8c0-.37.06-.73.22-.96V5.3H2A6.5 6.5 0 001.5 8c0 1.05.25 2.04.5 2.7l2.22-1.64z" fill="#FBBC05"/><path d="M8 3.5c.99 0 1.88.34 2.58 1.01l1.94-1.94A6.5 6.5 0 008 1.5a6.5 6.5 0 00-6 3.8l2.22 1.76C4.75 4.69 6.24 3.5 8 3.5z" fill="#EA4335"/></svg>
+                      Google Drive
+                    </div>
+                  </div>
+                  <div class="s4-up-sec">
+                    <span><svg width="11" height="11" viewBox="0 0 11 11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M5.5 1L1.5 2.8V5.5c0 2.2 1.7 3.9 4 4.5 2.3-.6 4-2.3 4-4.5V2.8L5.5 1z"/></svg> Your data is 100% secure</span>
+                    <span><svg width="11" height="11" viewBox="0 0 11 11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><rect x="2" y="5" width="7" height="5" rx="1"/><path d="M3.5 5V3.5a2 2 0 014 0V5"/></svg> Encrypted end-to-end</span>
+                    <span><svg width="11" height="11" viewBox="0 0 11 11" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><circle cx="5.5" cy="5.5" r="4"/><path d="M3.5 5.5l1.5 1.5 2.5-2.5"/></svg> No manual entry needed</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="s4-snav">
+              <button class="s4-snbk" style="visibility:hidden">← Back</button>
+              <div class="s4-sndots">
+                <div class="s4-sndot s4-sdon"></div><div class="s4-sndot"></div><div class="s4-sndot"></div><div class="s4-sndot"></div><div class="s4-sndot"></div>
+              </div>
+              <button class="s4-sncont" data-cont="0">Continue →</button>
+            </div>
+          </div>
+
+          <!-- ── SCREEN 1: AMBITIONS ── -->
+          <div class="s4-screen" id="s4-sc1">
+            <div class="s4-schdr">
+              <div>
+                <div class="s4-sctit">What lights you up?</div>
+                <div class="s4-scsub">Share your ambitions so we can guide you better.</div>
+              </div>
+              <span class="s4-scstep">Step <strong>2</strong> of 5</span>
+            </div>
+            <div class="s4-sscroll">
+              <div class="s4-amb-body">
+                <div class="s4-amb-grid">
+                  <div class="s4-amb-card">
+                    <div class="s4-amb-ico">↗</div>
+                    <div class="s4-amb-t">Grow in my current field</div>
+                    <div class="s4-amb-d">I want to advance and reach the next level.</div>
+                  </div>
+                  <div class="s4-amb-card">
+                    <div class="s4-amb-ico">🧭</div>
+                    <div class="s4-amb-t">Switch my career</div>
+                    <div class="s4-amb-d">I want to move into a new domain or role.</div>
+                  </div>
+                  <div class="s4-amb-card">
+                    <div class="s4-amb-ico">🚀</div>
+                    <div class="s4-amb-t">Start something of my own</div>
+                    <div class="s4-amb-d">I want to build my own venture or business.</div>
+                  </div>
+                  <div class="s4-amb-card">
+                    <div class="s4-amb-ico">🌐</div>
+                    <div class="s4-amb-t">Work remotely / Globally</div>
+                    <div class="s4-amb-d">I want location freedom and global opportunities.</div>
+                  </div>
+                  <div class="s4-amb-card">
+                    <div class="s4-amb-ico">🧠</div>
+                    <div class="s4-amb-t">Learn &amp; Upskill</div>
+                    <div class="s4-amb-d">I want to learn the right skills for my dream career.</div>
+                  </div>
+                  <div class="s4-amb-card">
+                    <div class="s4-amb-ico">🤝</div>
+                    <div class="s4-amb-t">Make an impact</div>
+                    <div class="s4-amb-d">I want meaning, purpose and to create impact.</div>
+                  </div>
+                </div>
+                <textarea class="s4-amb-ta" placeholder="Tell us more about your ambitions...&#10;e.g., I want to become a Product Designer in a top tech company and earn 25 LPA in the next 2 years." readonly></textarea>
+                <div class="s4-amb-taftr">0/500</div>
+              </div>
+            </div>
+            <div class="s4-snav">
+              <button class="s4-snbk" data-back="1">← Back</button>
+              <div class="s4-sndots">
+                <div class="s4-sndot"></div><div class="s4-sndot s4-sdon"></div><div class="s4-sndot"></div><div class="s4-sndot"></div><div class="s4-sndot"></div>
+              </div>
+              <button class="s4-sncont" data-cont="1">Continue →</button>
+            </div>
+          </div>
+
+          <!-- ── SCREEN 2: CAREER DNA ── -->
+          <div class="s4-screen" id="s4-sc2">
+            <div class="s4-schdr">
+              <div>
+                <div class="s4-sctit">Building your Career DNA...</div>
+                <div class="s4-scsub">Analyzing your profile to understand you better.</div>
+              </div>
+              <span class="s4-scstep">Step <strong>3</strong> of 5</span>
+            </div>
+            <div class="s4-dna-body">
+              <!-- Left: diagram -->
+              <div class="s4-dna-left">
+                <div class="s4-dna-diag">
+                  <!-- SVG connector lines -->
+                  <svg class="s4-dna-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+                    <line x1="50" y1="50" x2="50" y2="13" stroke="rgba(198,9,63,0.22)" stroke-width="0.7" stroke-dasharray="2.5,1.5"/>
+                    <line x1="50" y1="50" x2="16" y2="28" stroke="rgba(198,9,63,0.22)" stroke-width="0.7" stroke-dasharray="2.5,1.5"/>
+                    <line x1="50" y1="50" x2="84" y2="28" stroke="rgba(198,9,63,0.22)" stroke-width="0.7" stroke-dasharray="2.5,1.5"/>
+                    <line x1="50" y1="50" x2="16" y2="68" stroke="rgba(198,9,63,0.22)" stroke-width="0.7" stroke-dasharray="2.5,1.5"/>
+                    <line x1="50" y1="50" x2="84" y2="68" stroke="rgba(198,9,63,0.22)" stroke-width="0.7" stroke-dasharray="2.5,1.5"/>
+                    <line x1="50" y1="50" x2="50" y2="85" stroke="rgba(198,9,63,0.22)" stroke-width="0.7" stroke-dasharray="2.5,1.5"/>
+                    <!-- dot markers on lines -->
+                    <circle cx="50" cy="30" r="1.5" fill="rgba(198,9,63,0.45)"/>
+                    <circle cx="30" cy="38" r="1.5" fill="rgba(198,9,63,0.45)"/>
+                    <circle cx="70" cy="38" r="1.5" fill="rgba(198,9,63,0.45)"/>
+                    <circle cx="30" cy="59" r="1.5" fill="rgba(198,9,63,0.45)"/>
+                    <circle cx="70" cy="59" r="1.5" fill="rgba(198,9,63,0.45)"/>
+                    <circle cx="50" cy="68" r="1.5" fill="rgba(198,9,63,0.45)"/>
+                  </svg>
+                  <!-- Center node -->
+                  <div class="s4-dna-center">
+                    <div class="s4-dna-star">✦</div>
+                    <div class="s4-dna-cl">Your</div>
+                    <div class="s4-dna-cl2">Career DNA</div>
+                  </div>
+                  <!-- 6 outer nodes -->
+                  <div class="s4-dna-node" style="top:2%;left:50%;transform:translateX(-50%)">
+                    <div class="s4-dna-node-ico">◇</div>
+                    <div class="s4-dna-node-info"><div class="s4-dna-nv">Skills</div><div class="s4-dna-ns">24 identified</div></div>
+                  </div>
+                  <div class="s4-dna-node" style="top:20%;left:3%">
+                    <div class="s4-dna-node-ico">♡</div>
+                    <div class="s4-dna-node-info"><div class="s4-dna-nv">Interests</div><div class="s4-dna-ns">7 areas</div></div>
+                  </div>
+                  <div class="s4-dna-node" style="top:20%;right:3%">
+                    <div class="s4-dna-node-ico">⚡</div>
+                    <div class="s4-dna-node-info"><div class="s4-dna-nv">Strengths</div><div class="s4-dna-ns">8 core</div></div>
+                  </div>
+                  <div class="s4-dna-node" style="top:60%;left:3%">
+                    <div class="s4-dna-node-ico">💼</div>
+                    <div class="s4-dna-node-info"><div class="s4-dna-nv">Experience</div><div class="s4-dna-ns">6.2 years</div></div>
+                  </div>
+                  <div class="s4-dna-node" style="top:60%;right:3%">
+                    <div class="s4-dna-node-ico">👤</div>
+                    <div class="s4-dna-node-info"><div class="s4-dna-nv">Personality</div><div class="s4-dna-ns">INTJ-T</div></div>
+                  </div>
+                  <div class="s4-dna-node" style="top:82%;left:50%;transform:translateX(-50%)">
+                    <div class="s4-dna-node-ico">🏆</div>
+                    <div class="s4-dna-node-info"><div class="s4-dna-nv">Achievements</div><div class="s4-dna-ns">12 mapped</div></div>
+                  </div>
+                </div>
+                <!-- Progress bar -->
+                <div class="s4-dna-prog">
+                  <div class="s4-dna-prog-row">
+                    <span class="s4-dna-prog-ico">✦</span>
+                    <span class="s4-dna-prog-txt">Analyzing your resume, experience, skills and more...</span>
+                    <span class="s4-dna-prog-pct">68%</span>
+                  </div>
+                  <div class="s4-dna-ptrack"><div class="s4-dna-pfill"></div></div>
+                </div>
+                <!-- Security badges -->
+                <div class="s4-dna-badges">
+                  <span class="s4-dna-badge"><svg width="9" height="10" viewBox="0 0 9 10" fill="none" stroke="currentColor" stroke-width="1"><path d="M4.5 1L1 2.5V5c0 1.9 1.5 3.4 3.5 4C6 8.4 7.5 6.9 7.5 5V2.5L4.5 1z"/></svg> Your data is 100% secure</span>
+                  <span class="s4-dna-badge"><svg width="9" height="10" viewBox="0 0 9 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="1.5" y="4.5" width="6" height="4.5" rx="0.8"/><path d="M2.8 4.5V3a1.7 1.7 0 013.4 0v1.5"/></svg> Encrypted end-to-end</span>
+                  <span class="s4-dna-badge">✦ AI-Powered · Human-Guided</span>
+                </div>
+              </div>
+              <!-- Right: What we're discovering -->
+              <div class="s4-dna-right">
+                <div class="s4-dna-what">What we're discovering</div>
+                <div class="s4-dw-item">
+                  <div class="s4-dw-ico">◇</div>
+                  <div class="s4-dw-body">
+                    <div class="s4-dw-t">Skills &amp; Competencies</div>
+                    <div class="s4-dw-d">Identifying your technical and soft skills</div>
+                    <div class="s4-dw-bar"><div class="s4-dw-fill" style="--dw:90%"></div></div>
+                  </div>
+                </div>
+                <div class="s4-dw-item">
+                  <div class="s4-dw-ico">◉</div>
+                  <div class="s4-dw-body">
+                    <div class="s4-dw-t">Strengths Analysis</div>
+                    <div class="s4-dw-d">Mapping your core strengths and natural advantages</div>
+                    <div class="s4-dw-bar"><div class="s4-dw-fill" style="--dw:75%"></div></div>
+                  </div>
+                </div>
+                <div class="s4-dw-item">
+                  <div class="s4-dw-ico">💼</div>
+                  <div class="s4-dw-body">
+                    <div class="s4-dw-t">Experience Mapping</div>
+                    <div class="s4-dw-d">Understanding your journey and key achievements</div>
+                    <div class="s4-dw-bar"><div class="s4-dw-fill" style="--dw:60%"></div></div>
+                  </div>
+                </div>
+                <div class="s4-dw-item">
+                  <div class="s4-dw-ico">★</div>
+                  <div class="s4-dw-body">
+                    <div class="s4-dw-t">Career Fit Score</div>
+                    <div class="s4-dw-d">Evaluating roles that match your DNA</div>
+                    <div class="s4-dw-bar"><div class="s4-dw-fill" style="--dw:40%"></div></div>
+                  </div>
+                </div>
+                <div style="margin-top:12px;padding:10px;background:rgba(198,9,63,0.04);border-radius:8px;border:1px solid rgba(198,9,63,0.08)">
+                  <div style="font-size:11px;display:flex;align-items:flex-start;gap:5px;color:rgba(26,5,13,0.45);font-family:'Manrope',sans-serif;line-height:1.45">
+                    <span style="color:#C6093F;font-size:13px;flex-shrink:0">💡</span>
+                    This helps us create a plan that's 100% you.
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="s4-snav">
+              <button class="s4-snbk" data-back="2">← Back</button>
+              <div class="s4-sndots">
+                <div class="s4-sndot"></div><div class="s4-sndot"></div><div class="s4-sndot s4-sdon"></div><div class="s4-sndot"></div><div class="s4-sndot"></div>
+              </div>
+              <button class="s4-sncont" data-cont="2">Continue →</button>
+            </div>
+          </div>
+
+          <!-- ── SCREEN 3: PLAN ── -->
+          <div class="s4-screen" id="s4-sc3">
+            <div class="s4-schdr">
+              <div>
+                <div class="s4-sctit">Your personalised career plan is ready!</div>
+                <div class="s4-scsub">A clear roadmap to help you reach your goals faster.</div>
+              </div>
+              <span class="s4-scstep">Step <strong>4</strong> of 5</span>
+            </div>
+            <div class="s4-plan-body">
+              <!-- Goal card -->
+              <div class="s4-plan-goalcard">
+                <div class="s4-plan-goal-ico">🎯</div>
+                <div class="s4-plan-goal-txt">
+                  <div class="s4-plan-goal-lbl">YOUR GOAL</div>
+                  <div class="s4-plan-goal-desc">Become a Product Designer in a top tech company</div>
+                </div>
+                <div class="s4-plan-metab" style="margin-left:8px">
+                  <div class="s4-plan-metab-l">TARGET ROLE</div>
+                  <div class="s4-plan-metab-v">Product Designer</div>
+                  <div class="s4-plan-metab-s">High Market Demand</div>
+                </div>
+                <div class="s4-plan-metab">
+                  <div class="s4-plan-metab-l">TIMELINE</div>
+                  <div class="s4-plan-metab-v">9–12 months</div>
+                  <div class="s4-plan-metab-s">Full-time plan</div>
+                </div>
+                <div class="s4-plan-score-wrap">
+                  <div class="s4-plan-score-l">CAREER FIT</div>
+                  <div class="s4-plan-score-ring">
+                    <svg width="52" height="52" viewBox="0 0 52 52">
+                      <circle cx="26" cy="26" r="21" fill="none" stroke="rgba(198,9,63,0.12)" stroke-width="5"/>
+                      <circle cx="26" cy="26" r="21" fill="none" stroke="#C6093F" stroke-width="5" stroke-dasharray="118 132" stroke-linecap="round" transform="rotate(-90 26 26)"/>
+                    </svg>
+                    <div class="s4-plan-score-txt">
+                      <span class="s4-plan-score-pct">86%</span>
+                      <span class="s4-plan-score-gr">Great Fit</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Roadmap -->
+              <div class="s4-plan-rmap-hdr">
+                <div class="s4-plan-rmap-t">Your 9–12 Month Roadmap</div>
+                <div class="s4-plan-rmap-m">4 Phases · 24 Milestones</div>
+              </div>
+              <div class="s4-plan-phases">
+                <div class="s4-plan-phase">
+                  <div class="s4-plan-phico">🎯</div>
+                  <div class="s4-plan-phnum">Phase 1</div>
+                  <div class="s4-plan-phtit">Foundation</div>
+                  <div class="s4-plan-phmo">Month 1 – 3</div>
+                </div>
+                <div class="s4-plan-phase">
+                  <div class="s4-plan-phico">📚</div>
+                  <div class="s4-plan-phnum">Phase 2</div>
+                  <div class="s4-plan-phtit">Skill Building</div>
+                  <div class="s4-plan-phmo">Month 4 – 6</div>
+                </div>
+                <div class="s4-plan-phase">
+                  <div class="s4-plan-phico">🚀</div>
+                  <div class="s4-plan-phnum">Phase 3</div>
+                  <div class="s4-plan-phtit">Portfolio &amp; Visibility</div>
+                  <div class="s4-plan-phmo">Month 7 – 9</div>
+                </div>
+                <div class="s4-plan-phase">
+                  <div class="s4-plan-phico">🏆</div>
+                  <div class="s4-plan-phnum">Phase 4</div>
+                  <div class="s4-plan-phtit">Job Search &amp; Grow</div>
+                  <div class="s4-plan-phmo">Month 10 – 12</div>
+                </div>
+              </div>
+              <!-- Bottom 2-col -->
+              <div class="s4-plan-bot">
+                <div>
+                  <div class="s4-plan-focus-t">Key Focus Areas</div>
+                  <div class="s4-plan-frow"><div class="s4-plan-flbl"><span>UI/UX Fundamentals</span><span class="s4-plan-fpct">90%</span></div><div class="s4-plan-ftrk"><div class="s4-plan-ffill" style="--pw:90%;background:linear-gradient(90deg,#FF8A65,#F4511E)"></div></div></div>
+                  <div class="s4-plan-frow"><div class="s4-plan-flbl"><span>Product Design Tools</span><span class="s4-plan-fpct">75%</span></div><div class="s4-plan-ftrk"><div class="s4-plan-ffill" style="--pw:75%;background:linear-gradient(90deg,#66BB6A,#388E3C)"></div></div></div>
+                  <div class="s4-plan-frow"><div class="s4-plan-flbl"><span>Portfolio Projects</span><span class="s4-plan-fpct">60%</span></div><div class="s4-plan-ftrk"><div class="s4-plan-ffill" style="--pw:60%;background:linear-gradient(90deg,#42A5F5,#1565C0)"></div></div></div>
+                  <div class="s4-plan-frow"><div class="s4-plan-flbl"><span>User Research</span><span class="s4-plan-fpct">45%</span></div><div class="s4-plan-ftrk"><div class="s4-plan-ffill" style="--pw:45%;background:linear-gradient(90deg,#AB47BC,#7B1FA2)"></div></div></div>
+                  <div class="s4-plan-frow"><div class="s4-plan-flbl"><span>Interview Preparation</span><span class="s4-plan-fpct">30%</span></div><div class="s4-plan-ftrk"><div class="s4-plan-ffill" style="--pw:30%;background:linear-gradient(90deg,#EF5350,#C62828)"></div></div></div>
+                </div>
+                <div>
+                  <div class="s4-plan-next-t">What's Next?</div>
+                  <div class="s4-plan-nitem"><div class="s4-plan-nnum">1</div><div><div class="s4-plan-ntit">Complete UI/UX Fundamentals course</div><div class="s4-plan-ndes">Recommended: Google UX Design Certificate</div></div></div>
+                  <div class="s4-plan-nitem"><div class="s4-plan-nnum">2</div><div><div class="s4-plan-ntit">Build your first portfolio project</div><div class="s4-plan-ndes">Apply learning in a real-world case study</div></div></div>
+                  <div class="s4-plan-nitem"><div class="s4-plan-nnum">3</div><div><div class="s4-plan-ntit">Get feedback from our AI Coach</div><div class="s4-plan-ndes">Improve and iterate with personalised feedback</div></div></div>
+                  <div class="s4-plan-nstar"><span class="s4-plan-nstar-ico">✦</span><span class="s4-plan-nstar-txt">We'll check in weekly and adjust your plan as you progress.</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="s4-snav">
+              <button class="s4-snbk" data-back="3">← Back</button>
+              <div class="s4-sndots">
+                <div class="s4-sndot"></div><div class="s4-sndot"></div><div class="s4-sndot"></div><div class="s4-sndot s4-sdon"></div><div class="s4-sndot"></div>
+              </div>
+              <button class="s4-sncont" data-cont="3">Continue →</button>
+            </div>
+          </div>
+
+          <!-- ── SCREEN 4: ACCOUNTABILITY ── -->
+          <div class="s4-screen" id="s4-sc4">
+            <div class="s4-schdr">
+              <div>
+                <div class="s4-sctit">Weekly Check-in</div>
+                <div class="s4-scsub">Your growth is our priority. Let's review, reflect and move forward.</div>
+              </div>
+              <span class="s4-acc-date">Week of May 19 – 25, 2024 📅</span>
+            </div>
+            <div class="s4-acc-body">
+              <div>
+                <div class="s4-acc-glance-t">This Week at a Glance</div>
+                <div class="s4-acc-stats">
+                  <div class="s4-acc-stat">
+                    <div class="s4-acc-stat-ico">✅</div>
+                    <div class="s4-acc-stat-v">5<span style="font-size:11px;color:rgba(26,5,13,0.35)">/6</span></div>
+                    <div class="s4-acc-stat-l">Tasks Completed</div>
+                    <div class="s4-acc-stat-bar" style="background:linear-gradient(90deg,#28C840,#1A8A2A)"></div>
+                  </div>
+                  <div class="s4-acc-stat">
+                    <div class="s4-acc-stat-ico">🔥</div>
+                    <div class="s4-acc-stat-v">3</div>
+                    <div class="s4-acc-stat-l">Day Streak</div>
+                    <div class="s4-acc-stat-bar" style="background:linear-gradient(90deg,#FF9800,#E65100)"></div>
+                  </div>
+                  <div class="s4-acc-stat">
+                    <div class="s4-acc-stat-ico">⏱</div>
+                    <div class="s4-acc-stat-v">4.2<span style="font-size:9px;color:rgba(26,5,13,0.35)">hrs</span></div>
+                    <div class="s4-acc-stat-l">Time Invested</div>
+                    <div class="s4-acc-stat-bar" style="background:linear-gradient(90deg,#42A5F5,#1565C0)"></div>
+                  </div>
+                  <div class="s4-acc-stat">
+                    <div class="s4-acc-stat-ico">📊</div>
+                    <div class="s4-acc-stat-v">78<span style="font-size:11px;color:rgba(26,5,13,0.35)">%</span></div>
+                    <div class="s4-acc-stat-l">Overall Progress</div>
+                    <div class="s4-acc-stat-bar" style="background:linear-gradient(90deg,#AB47BC,#7B1FA2)"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="s4-acc-main">
+                <!-- Progress table -->
+                <div class="s4-acc-table">
+                  <div class="s4-acc-table-t">Your Progress</div>
+                  <div class="s4-acc-table-hdr"><span>TASK</span><span>STATUS</span><span>PROGRESS</span></div>
+                  <div class="s4-acc-row">
+                    <div><div class="s4-acc-task">Complete foundational skills</div><div class="s4-acc-task-sub">Week 1–2</div></div>
+                    <div class="s4-acc-status"><div class="s4-acc-sts s4-acc-sts-ok">✓</div></div>
+                    <div><div class="s4-acc-ppct">100%</div><div class="s4-acc-ptrk"><div class="s4-acc-pfill" style="--aw:100%;background:#28C840"></div></div></div>
+                  </div>
+                  <div class="s4-acc-row">
+                    <div><div class="s4-acc-task">Build a strong portfolio</div><div class="s4-acc-task-sub">Week 3–6</div></div>
+                    <div class="s4-acc-status"><div class="s4-acc-sts s4-acc-sts-ok">✓</div></div>
+                    <div><div class="s4-acc-ppct">85%</div><div class="s4-acc-ptrk"><div class="s4-acc-pfill" style="--aw:85%;background:#28C840"></div></div></div>
+                  </div>
+                  <div class="s4-acc-row">
+                    <div><div class="s4-acc-task">Gain relevant experience</div><div class="s4-acc-task-sub">Week 7–10</div></div>
+                    <div class="s4-acc-status"><div class="s4-acc-sts s4-acc-sts-wip">⏳</div></div>
+                    <div><div class="s4-acc-ppct">60%</div><div class="s4-acc-ptrk"><div class="s4-acc-pfill" style="--aw:60%;background:#FF9800"></div></div></div>
+                  </div>
+                  <div class="s4-acc-row">
+                    <div><div class="s4-acc-task">Optimize resume &amp; LinkedIn</div><div class="s4-acc-task-sub">Week 11</div></div>
+                    <div class="s4-acc-status"><div class="s4-acc-sts s4-acc-sts-ok">✓</div></div>
+                    <div><div class="s4-acc-ppct">100%</div><div class="s4-acc-ptrk"><div class="s4-acc-pfill" style="--aw:100%;background:#28C840"></div></div></div>
+                  </div>
+                  <div class="s4-acc-row">
+                    <div><div class="s4-acc-task">Prepare for interviews</div><div class="s4-acc-task-sub">Week 12</div></div>
+                    <div class="s4-acc-status"><div class="s4-acc-sts s4-acc-sts-nd">○</div></div>
+                    <div><div class="s4-acc-ppct">40%</div><div class="s4-acc-ptrk"><div class="s4-acc-pfill" style="--aw:40%;background:rgba(26,5,13,0.25)"></div></div></div>
+                  </div>
+                  <div class="s4-acc-view">View full plan →</div>
+                </div>
+                <!-- Sidebar -->
+                <div class="s4-acc-side">
+                  <div class="s4-acc-coach">
+                    <div class="s4-acc-coach-t">Coach's Note <span style="font-size:14px;color:rgba(26,5,13,0.20)">"</span></div>
+                    <div class="s4-acc-coach-inner">
+                      <div class="s4-acc-coach-av">👩</div>
+                      <div>
+                        <div class="s4-acc-coach-msg">Great job staying consistent! You're building real momentum. Let's focus on finishing your portfolio and mock interviews this week.</div>
+                        <div class="s4-acc-coach-sig">Your Coach</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="s4-acc-next">
+                    <div class="s4-acc-next-t">What's Next (This Week)</div>
+                    <div class="s4-acc-nitem"><div class="s4-acc-nchk"></div><div><div class="s4-acc-nttl">Finish portfolio case study</div><div class="s4-acc-ndte">Due May 22</div></div></div>
+                    <div class="s4-acc-nitem"><div class="s4-acc-nchk"></div><div><div class="s4-acc-nttl">Mock interview session</div><div class="s4-acc-ndte">Due May 24</div></div></div>
+                    <div class="s4-acc-nitem"><div class="s4-acc-nchk"></div><div><div class="s4-acc-nttl">Skill boost: Advanced Figma</div><div class="s4-acc-ndte">Due May 25</div></div></div>
+                  </div>
+                  <div class="s4-acc-conf">
+                    <div class="s4-acc-conf-t">Accountability Check-in</div>
+                    <div class="s4-acc-conf-s">How confident are you this week?</div>
+                    <div class="s4-acc-conf-nums">
+                      <div class="s4-acc-conf-n">1</div>
+                      <div class="s4-acc-conf-n">2</div>
+                      <div class="s4-acc-conf-n">3</div>
+                      <div class="s4-acc-conf-n s4-conf-sel">4</div>
+                      <div class="s4-acc-conf-n">5</div>
+                    </div>
+                    <div class="s4-acc-conf-lbls"><span>Not confident</span><span>Very confident</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="s4-snav">
+              <button class="s4-snbk" data-back="4">← Back</button>
+              <div class="s4-sndots">
+                <div class="s4-sndot"></div><div class="s4-sndot"></div><div class="s4-sndot"></div><div class="s4-sndot"></div><div class="s4-sndot s4-sdon"></div>
+              </div>
+              <button class="s4-sncont" style="background:rgba(26,5,13,0.80);box-shadow:none">Get Started ✦</button>
+            </div>
+          </div>
+
+        </div><!-- /#s4-bbody -->
+      </div><!-- /#s4-browser -->
+    </div><!-- /#s4-right -->
+
+      </div><!-- /.s4-body -->
+
+      <!-- CTA -->
+      <div class="s4-new-cta">
+        <button class="s4-new-cta-btn">&#10024; Build my career DNA</button>
+        <p class="s4-new-cta-sub">
+          <svg width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><rect x="2.5" y="5.5" width="8" height="6" rx="1"/><path d="M4 5.5V4a2.5 2.5 0 015 0v1.5"/></svg>
+          Secure. Private. Only you can access your data.
+        </p>
+      </div>
+
+    </div><!-- /.s4-wrap -->
+  </section>
+
+  <!-- S5 Accountability: removed -->
+
+
+  <!-- ════════════════════ S7: WHY AI CAREER COACH ════════════════════ -->
+  <section id="s7-split" aria-label="Why AI Career Coach">
+    <div class="s7-inner">
+
+      <p class="s7-eyebrow s7-reveal">Why AI Career Coach?</p>
+      <h2 class="s7-headline s7-reveal">Not Just Chat. <em>A Coach That Gets You.</em></h2>
+      <p class="s7-subtitle s7-reveal">General LLMs give you answers. AI Career Coach gives you clarity, strategy and action.</p>
+
+      <div class="s7-windows s7-reveal">
+
+        <!-- LEFT: Generic AI Chatbot -->
+        <div class="s7-win s7-win-l">
+          <div class="s7-titlebar">
+            <div class="s7-dots"><span class="s7-dot s7-dot-r"></span><span class="s7-dot s7-dot-y"></span><span class="s7-dot s7-dot-g"></span></div>
+            <div class="s7-titlebar-name">AI Chatbot</div>
+          </div>
+          <div class="s7-messages" id="s7-chat-l">
+            <div class="s7-msg s7-msg-user" data-delay="0">
+              <div class="s7-av"><svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="s7skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F5D0C5"/><stop offset="100%" stop-color="#E8B4A2"/></linearGradient><linearGradient id="s7hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2C1810"/><stop offset="100%" stop-color="#1A0E08"/></linearGradient></defs><circle cx="40" cy="40" r="40" fill="#F0E6E0"/><ellipse cx="40" cy="38" rx="16" ry="18" fill="url(#s7skin)"/><ellipse cx="40" cy="24" rx="17" ry="14" fill="url(#s7hair)"/><path d="M23 30 Q23 18 40 18 Q57 18 57 30 Q57 24 50 22 Q40 20 30 22 Q23 24 23 30Z" fill="url(#s7hair)"/><circle cx="34" cy="37" r="1.8" fill="#1A0E08"/><circle cx="46" cy="37" r="1.8" fill="#1A0E08"/><path d="M36 44 Q40 47 44 44" stroke="#C4887A" stroke-width="1.5" fill="none" stroke-linecap="round"/><rect x="20" y="62" width="40" height="20" rx="4" fill="#4A6FA5"/><rect x="32" y="58" width="16" height="8" rx="2" fill="url(#s7skin)"/></svg></div>
+              <div class="s7-bub s7-bub-user">Help me improve my resume for a Senior Marketing role.</div>
+            </div>
+            <div class="s7-msg" data-delay="800">
+              <div class="s7-av s7-av-bot"><svg viewBox="0 0 24 24" fill="none" stroke="rgba(26,5,13,0.35)" stroke-width="1.5"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+              <div class="s7-bub s7-bub-bot">
+                <div class="s7-bub-name">AI Chatbot</div>
+                <div>Sure! Here are some tips for improving your resume:</div>
+                <ol>
+                  <li>Use strong action verbs like 'managed', 'led', 'developed'</li>
+                  <li>Quantify your achievements where possible</li>
+                  <li>Keep it to one or two pages</li>
+                  <li>Tailor your summary to the role</li>
+                  <li>Use a clean, professional format</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+          <div class="s7-input">
+            <div class="s7-input-field">Type a message...</div>
+            <div class="s7-input-btn"><svg viewBox="0 0 24 24" fill="none" stroke="rgba(26,5,13,0.30)" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></div>
+          </div>
+        </div>
+
+        <!-- DIVIDER -->
+        <div class="s7-divider"></div>
+
+        <!-- RIGHT: Starity AI Career Coach -->
+        <div class="s7-win s7-win-r">
+          <div class="s7-titlebar">
+            <div class="s7-dots"><span class="s7-dot s7-dot-r"></span><span class="s7-dot s7-dot-y"></span><span class="s7-dot s7-dot-g"></span></div>
+            <div class="s7-titlebar-name">Starity AI Career Coach</div>
+          </div>
+          <div class="s7-messages" id="s7-chat-r">
+            <div class="s7-msg s7-msg-user" data-delay="0">
+              <div class="s7-av"><svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"><circle cx="40" cy="40" r="40" fill="#F0E6E0"/><ellipse cx="40" cy="38" rx="16" ry="18" fill="url(#s7skin)"/><ellipse cx="40" cy="24" rx="17" ry="14" fill="url(#s7hair)"/><path d="M23 30 Q23 18 40 18 Q57 18 57 30 Q57 24 50 22 Q40 20 30 22 Q23 24 23 30Z" fill="url(#s7hair)"/><circle cx="34" cy="37" r="1.8" fill="#1A0E08"/><circle cx="46" cy="37" r="1.8" fill="#1A0E08"/><path d="M36 44 Q40 47 44 44" stroke="#C4887A" stroke-width="1.5" fill="none" stroke-linecap="round"/><rect x="20" y="62" width="40" height="20" rx="4" fill="#4A6FA5"/><rect x="32" y="58" width="16" height="8" rx="2" fill="url(#s7skin)"/></svg></div>
+              <div class="s7-bub s7-bub-user">Help me improve my resume for a Senior Marketing role.</div>
+            </div>
+            <div class="s7-msg" data-delay="800">
+              <div class="s7-av s7-av-coach"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+              <div class="s7-bub s7-bub-coach">
+                <div class="s7-bub-name">Starity AI Career Coach</div>
+                <div>Got it, Ananya! I've analyzed your profile and researched JDs relevant to Senior Marketing Manager roles. Here are the improvements we need to make:</div>
+                <div class="s7-cl">
+                  <div class="s7-ci"><div class="s7-ci-icon">&#10003;</div><span>In our discovery conversation, we found your campaigns delivered <strong>32% engagement lift</strong>, <strong>2.1M reach</strong>, and you scaled the team from <strong>4 to 12</strong>. Adding these metrics will position you as a strong leader.</span></div>
+                  <div class="s7-ci"><div class="s7-ci-icon">&#10003;</div><span>Rewriting your summary to position you for <strong>Head of Marketing / Sr. Marketing Manager</strong> roles, highlighting your years of industry experience, cross-functional abilities, and international market exposure to set a clear narrative.</span></div>
+                  <div class="s7-ci"><div class="s7-ci-icon">&#10003;</div><span>Removing the outdated 2018 internship section. It's diluting your senior positioning.</span></div>
+                  <div class="s7-ci"><div class="s7-ci-icon">&#10003;</div><span>Based on JD research, optimizing your resume for ATS keywords: <strong>'brand strategy'</strong>, <strong>'P&amp;L ownership'</strong>, <strong>'cross-functional leadership'</strong>.</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="s7-input">
+            <div class="s7-input-field">Type a message...</div>
+            <div class="s7-input-btn"><svg viewBox="0 0 24 24" fill="none" stroke="#C6093F" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></div>
+          </div>
+        </div>
+
+      </div><!-- /.s7-windows -->
+
+      <!-- BOTTOM RESULTS BAR -->
+      <div class="s7-bottom s7-reveal">
+        <div class="s7-bottom-label">The Result?</div>
+        <div class="s7-bottom-items">
+          <div class="s7-bi">
+            <div class="s7-bi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#C6093F" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+            <span>Sharper positioning<br>for better opportunities</span>
+          </div>
+          <div class="s7-bi">
+            <div class="s7-bi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#C6093F" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></div>
+            <span>Focused job search<br>with higher interview chances</span>
+          </div>
+          <div class="s7-bi">
+            <div class="s7-bi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#C6093F" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div>
+            <span>Faster career<br>growth</span>
+          </div>
+          <div class="s7-bi">
+            <div class="s7-bi-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#C6093F" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="8.5" cy="7" r="4"/><polyline points="17 11 19 13 23 9"/></svg></div>
+            <span>More confidence<br>in every decision</span>
+          </div>
+        </div>
+        <p class="s7-bottom-foot">Go beyond generic answers. Get a career coach that <strong>works for you</strong> - 24/7.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════ S6: WHAT YOU GET ════════════════════ -->
+  <section id="s6-whatyouget" aria-label="What You Get">
+
+    <div id="s6-header">
+      <p id="s6-eyebrow">What You Get</p>
+      <h2 id="s6-h2">Five pillars of your career,<br><em>all connected.</em></h2>
+      <p id="s6-sub">Most career tools solve one problem. Starity maps your entire career universe: career path, skills gap, resume, interview prep, and salary intel. All connected.</p>
+    </div>
+
+    <div id="s6-orbit-wrap">
+
+      <div id="s6-glow-bg"></div>
+
+      <!-- SVG: orbit rings + glowing connector lines (built by JS) -->
+      <svg id="s6-svg" aria-hidden="true"></svg>
+
+      <!-- Center: DNA canvas + rotating rings -->
+      <div id="s6-center">
+        <div id="s6-orb-glow"></div>
+        <canvas id="s6-dna" width="140" height="140"></canvas>
+        <div id="s6-cring-1"></div>
+        <div id="s6-cring-2"></div>
+        <p id="s6-clbl">Career DNA</p>
+        <p id="s6-status">● SYSTEM ACTIVE</p>
+      </div>
+
+      <!-- 6 orbital cards -->
+      <div class="s6-card" data-idx="0">
+        <div class="s6-ci">
+          <div class="s6-br s6-br-tl"></div><div class="s6-br s6-br-tr"></div>
+          <div class="s6-br s6-br-bl"></div><div class="s6-br s6-br-br"></div>
+          <div class="s6-card-top">
+            <div class="s6-ico"><svg viewBox="0 0 14 14" fill="none" stroke="#C6093F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M1 7h12M9 3l4 4-4 4"/></svg></div>
+            <span class="s6-tag">01</span>
+          </div>
+          <div class="s6-ch">Career Path Planning</div>
+          <div class="s6-cd">Your personalized career roadmap from today to exactly where you want to be</div>
+        </div>
+      </div>
+
+      <div class="s6-card" data-idx="1">
+        <div class="s6-ci">
+          <div class="s6-br s6-br-tl"></div><div class="s6-br s6-br-tr"></div>
+          <div class="s6-br s6-br-bl"></div><div class="s6-br s6-br-br"></div>
+          <div class="s6-card-top">
+            <div class="s6-ico"><svg viewBox="0 0 14 14" fill="none" stroke="#C6093F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 12V2M3 6l4-4 4 4"/></svg></div>
+            <span class="s6-tag">02</span>
+          </div>
+          <div class="s6-ch">Skills Gap Analysis</div>
+          <div class="s6-cd">What to learn next for career development, ranked by impact</div>
+        </div>
+      </div>
+
+      <div class="s6-card" data-idx="2">
+        <div class="s6-ci">
+          <div class="s6-br s6-br-tl"></div><div class="s6-br s6-br-tr"></div>
+          <div class="s6-br s6-br-bl"></div><div class="s6-br s6-br-br"></div>
+          <div class="s6-card-top">
+            <div class="s6-ico"><svg viewBox="0 0 14 14" fill="none" stroke="#C6093F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="1" width="10" height="12" rx="1.5"/><path d="M4 5h6M4 8h6M4 11h3"/></svg></div>
+            <span class="s6-tag">03</span>
+          </div>
+          <div class="s6-ch">AI Resume Builder</div>
+          <div class="s6-cd">Rebuilt for every role, tailored to each job in under 60 seconds</div>
+        </div>
+      </div>
+
+      <div class="s6-card" data-idx="3">
+        <div class="s6-ci">
+          <div class="s6-br s6-br-tl"></div><div class="s6-br s6-br-tr"></div>
+          <div class="s6-br s6-br-bl"></div><div class="s6-br s6-br-br"></div>
+          <div class="s6-card-top">
+            <div class="s6-ico"><svg viewBox="0 0 14 14" fill="none" stroke="#C6093F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2a1 1 0 011-1h8a1 1 0 011 1v7a1 1 0 01-1 1H5l-3 3V2z"/></svg></div>
+            <span class="s6-tag">04</span>
+          </div>
+          <div class="s6-ch">Interview Preparation</div>
+          <div class="s6-cd">AI-powered mock interviews until rejection is no longer an option</div>
+        </div>
+      </div>
+
+      <div class="s6-card" data-idx="4">
+        <div class="s6-ci">
+          <div class="s6-br s6-br-tl"></div><div class="s6-br s6-br-tr"></div>
+          <div class="s6-br s6-br-bl"></div><div class="s6-br s6-br-br"></div>
+          <div class="s6-card-top">
+            <div class="s6-ico"><svg viewBox="0 0 14 14" fill="none" stroke="#C6093F" stroke-width="1.5" stroke-linecap="round"><circle cx="7" cy="7" r="4"/><path d="M7 1v2M7 11v2M1 7h2M11 7h2"/></svg></div>
+            <span class="s6-tag">05</span>
+          </div>
+          <div class="s6-ch">Salary Intelligence</div>
+          <div class="s6-cd">Know your market worth and master salary negotiation</div>
+        </div>
+      </div>
+
+
+    </div><!-- /#s6-orbit-wrap -->
+
+    <p id="s6-footer">Most career tools solve one problem. Starity's AI career coach solves <em>all five.</em></p>
+
+  </section>
+
+  <!-- ════════════════════ S8: TRANSFORMATION ════════════════════ -->
+  <section id="s8-transform" aria-label="Before and After">
+    <canvas id="s8-bg-canvas"></canvas>
+    <div class="s8-inner">
+
+      <p id="s8-eye">Real Results</p>
+      <h2 id="s8-headline">This is what changes<br>when you have an <em>AI career coach</em>.</h2>
+
+      <div class="s8-split">
+
+        <!-- BEFORE -->
+        <div id="s8-before">
+          <span class="s8-side-label">Before Starity</span>
+          <div class="s8-stat" id="s8-b0">
+            <div class="s8-stat-n">200+</div>
+            <div class="s8-stat-l">Applications sent blindly</div>
+          </div>
+          <div class="s8-stat" id="s8-b1">
+            <div class="s8-stat-n">3</div>
+            <div class="s8-stat-l">Callbacks received</div>
+          </div>
+          <div class="s8-stat" id="s8-b2">
+            <div class="s8-stat-n" id="s8-shake-n">?</div>
+            <div class="s8-stat-l">No clear direction</div>
+          </div>
+          <div class="s8-tags">
+            <span class="s8-tag">Rejections</span>
+            <span class="s8-tag">Stress</span>
+            <span class="s8-tag">Confusion</span>
+          </div>
+        </div>
+
+        <!-- CENTER divider -->
+        <div id="s8-center">
+          <div id="s8-track-wrap"><div id="s8-track-fill"></div></div>
+          <div id="s8-node-wrap">
+            <canvas id="s8-dna-canvas" width="80" height="80"></canvas>
+            <div class="s8-nring" id="s8-nr1"></div>
+            <div class="s8-nring" id="s8-nr2"></div>
+          </div>
+          <div id="s8-node-lbl">CAREER DNA</div>
+          <div id="s8-vs">VS</div>
+        </div>
+
+        <!-- AFTER -->
+        <div id="s8-after">
+          <span class="s8-side-label">With Starity</span>
+          <div class="s8-stat" id="s8-a0">
+            <div class="s8-stat-n">+<span id="s8-a0n">0</span>%</div>
+            <div class="s8-stat-l">Salary potential increase</div>
+          </div>
+          <div class="s8-stat" id="s8-a1">
+            <div class="s8-stat-n"><span id="s8-a1n">0</span>×</div>
+            <div class="s8-stat-l">Interview success rate</div>
+          </div>
+          <div class="s8-stat" id="s8-a2">
+            <div class="s8-stat-n">✦ Fit</div>
+            <div class="s8-stat-l">Career alignment score</div>
+          </div>
+          <div class="s8-tags">
+            <span class="s8-tag">Confidence</span>
+            <span class="s8-tag">Momentum</span>
+            <span class="s8-tag">Direction</span>
+          </div>
+        </div>
+
+      </div><!-- /.s8-split -->
+
+      <div id="s8-punch">
+        <p>You finally know <em>where to aim.</em></p>
+      </div>
+
+      <div id="s8-cta">
+        <button id="s8-cta-btn" aria-label="Start your free AI career coaching session">Start Free Session</button>
+        <span id="s8-cta-note">No credit card · Cancel anytime</span>
+      </div>
+
+    </div><!-- /.s8-inner -->
+  </section>
+
+  <!-- ════════════════════ FOOTER ════════════════════ -->
+  <footer id="site-footer" aria-label="Site footer">
+    <div class="ft-inner">
+      <div class="ft-top">
+
+        <!-- Brand -->
+        <div class="ft-brand">
+          <img src="assets/images/logo.png" alt="Starity" class="ft-logo" style="height:38px;width:auto;margin-bottom:12px;display:block;margin-left:-7px;">
+          <p class="ft-tagline">AI-powered career coaching that builds your Career DNA, remembers your journey, and grows with you. From career planning to offer letter.</p>
+          <div class="ft-social">
+            <a href="https://www.linkedin.com/company/starity/" class="ft-soc" aria-label="LinkedIn" target="_blank" rel="noopener">in</a>
+            <a href="https://www.instagram.com/starity.co/" class="ft-soc" aria-label="Instagram" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg></a>
+          </div>
+        </div>
+
+        <!-- Resources -->
+        <div class="ft-col">
+          <div class="ft-col-head">Resources</div>
+          <ul>
+            <li><a href="career-blog.html">Career Blog</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+          </ul>
+        </div>
+
+        <!-- Support -->
+        <div class="ft-col">
+          <div class="ft-col-head">Support</div>
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+
+      </div><!-- /.ft-top -->
+
+      <div class="ft-bottom">
+        <span class="ft-copy">© 2026 Starity Technologies Pvt. Ltd. All rights reserved.</span>
+        <div class="ft-legal">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </div>
+      </div>
+
+    </div><!-- /.ft-inner -->
+  </footer>
+
+
+  <script src="assets/js/pages/home.js"></script>
+
+</body>
+</html>
